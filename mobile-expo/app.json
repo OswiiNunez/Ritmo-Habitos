@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Ritmo",
+    "slug": "ritmo-habitos",
+    "scheme": "ritmo",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {"supportsTablet":true,"bundleIdentifier":"mx.ritmo.habitos.expo"},
+    "android": {
+      "package": "mx.ritmo.habitos.expo",
+      "permissions": ["android.permission.POST_NOTIFICATIONS","android.permission.SCHEDULE_EXACT_ALARM"],
+      "adaptiveIcon": {"backgroundColor":"#177768","foregroundImage":"./assets/adaptive-icon.png"}
+    },
+    "plugins": ["expo-router","@react-native-community/datetimepicker",["expo-notifications",{"color":"#177768"}]]
+  }
+}
