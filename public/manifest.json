@@ -1,0 +1,23 @@
+{
+  "id": "/",
+  "name": "Ritmo · Tablero de hábitos",
+  "short_name": "Ritmo",
+  "description": "Agua, movimiento y estudio, a tu propio ritmo.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f6",
+  "theme_color": "#177768",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Registrar agua", "short_name": "Agua", "url": "/?category=agua", "icons": [{"src":"/icons/icon-192.png","sizes":"192x192"}] },
+    { "name": "Ver ejercicio", "short_name": "Ejercicio", "url": "/?category=ejercicio" },
+    { "name": "Ver estudio", "short_name": "Estudio", "url": "/?category=estudio" },
+    { "name": "Nuevo hábito", "short_name": "Crear", "url": "/?action=new" }
+  ]
+}
