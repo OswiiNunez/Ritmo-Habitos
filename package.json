@@ -1,0 +1,28 @@
+{
+  "name": "ritmo-habitos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tablero de hábitos en español: PWA y app móvil con Expo Go",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build && node scripts/cache-manifest.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test tests/*.test.mjs",
+    "test:e2e": "playwright test",
+    "push:keys": "node server/keys.mjs",
+    "push:serve": "node --env-file-if-exists=.env server/index.mjs",
+    "push:send": "node --env-file-if-exists=.env server/send.mjs",
+    "mobile": "npm --prefix mobile-expo start"
+  },
+  "dependencies": {
+    "web-push": "3.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "vite": "8.4.1"
+  }
+}
